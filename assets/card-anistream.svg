@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="210" viewBox="0 0 590 210" role="img" aria-label="AniStream">
+  <style>
+    text { font-family:'JetBrains Mono',Consolas,'Courier New',monospace; }
+    .border { stroke-dasharray:1600; stroke-dashoffset:1600; animation:draw 3.2s ease-out forwards; }
+    @keyframes draw { to { stroke-dashoffset:0; } }
+    .pulse { animation:pulse 2.6s ease-in-out infinite; }
+    @keyframes pulse { 0%,100%{opacity:.4} 50%{opacity:1} }
+    .rise { opacity:0; animation:rise .9s ease-out forwards; }
+    @keyframes rise { from{opacity:0;transform:translateY(10px)} to{opacity:1;transform:translateY(0)} }
+  </style>
+  <rect x="4" y="4" width="582" height="202" rx="12" fill="#0D1117"/>
+  <rect class="border" x="4" y="4" width="582" height="202" rx="12" fill="none" stroke="#00C853" stroke-width="2"/>
+  <rect x="4" y="4" width="10" height="202" fill="#00C853"/>
+  <rect x="462" y="36" width="104" height="64" rx="8" fill="none" stroke="#00C853" stroke-width="3" class="pulse"/><polygon points="500,52 530,68 500,84" fill="#00C853" class="pulse"/><line x1="514" y1="100" x2="514" y2="118" stroke="#00C853" stroke-width="3"/><line x1="486" y1="120" x2="542" y2="120" stroke="#00C853" stroke-width="3"/>
+  <text class="rise" style="animation-delay:.2s" x="40" y="66" font-size="30" font-weight="700" fill="#F4F1E8">AniStream</text>
+  <text class="rise" style="animation-delay:.45s" x="40" y="104" font-size="17" fill="#8B949E">Streaming de animes · celular e Smart TV</text>
+  <text class="rise" style="animation-delay:.7s" x="40" y="150" font-size="16" fill="#00C853">Kotlin  ·  Room  ·  Media3  ·  v2.0.0</text>
+  <rect x="40" y="168" width="54" height="4" fill="#F5B301" class="pulse"/>
+</svg>

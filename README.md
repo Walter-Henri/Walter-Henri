@@ -88,22 +88,7 @@ todo dia.
 
 ## `03 // TERMINAL`
 
-```bash
-> iniciando whsv.territorio ...
-
-[ OK ] perfil carregado ............ Walter Henrique <whsv>
-[ OK ] módulo jogos ................ Python + Pygame
-[ OK ] módulo tempo real ........... WebRTC + TCP/LAN
-[ OK ] módulo mobile ............... Kotlin + Android
-
-CARGO       : desenvolvedor — CIn/UFPE
-TECNOLOGIAS : Python · JavaScript · Kotlin
-CONSTRUINDO : PaperWorld (Paper.io)
-FOCO        : multiplayer, redes, sistemas em tempo real
-STATUS      : NO AR
-
-> aguardando o próximo território... █
-```
+<div align="center"><img src="./assets/terminal.svg" alt="Terminal whsv.territorio: módulos carregados e status no ar" width="100%" /></div>
 
 ---
 
@@ -132,6 +117,13 @@ sincronização de estado e pelos bots.
 ---
 
 ## `05 // ARQUIVO_DE_PROJETOS`
+
+<div align="center">
+<a href="https://github.com/Walter-Henri/Paper.io"><img src="./assets/card-paperworld.svg" alt="PaperWorld — conquista de território" width="49%" /></a>
+<a href="https://slide-controle.vercel.app"><img src="./assets/card-slidesync.svg" alt="SlideSync — controle remoto de slides" width="49%" /></a>
+<img src="./assets/card-anistream.svg" alt="AniStream — streaming de animes para Smart TV" width="49%" />
+<a href="https://github.com/Walter-Henri/CAD"><img src="./assets/card-recife.svg" alt="Recife em mapas — áreas de risco" width="49%" /></a>
+</div>
 
 | Projeto | O que é | Stack | Acesso |
 |---|---|---|---|
@@ -241,6 +233,11 @@ O que os projetos provam, além da stack:
 <div align="center">
 
 <img src="https://ghchart.rshah.org/00C853/Walter-Henri" alt="Mapa de contribuições de Walter-Henri" width="100%" />
+
+<!-- snake: descomentar quando o workflow gerar a branch output
+<div align="center"><img src="https://raw.githubusercontent.com/Walter-Henri/Walter-Henri/output/snake.svg" alt="Snake comendo as contribuições de Walter-Henri" width="100%" /></div>
+-->
+
 
 </div>
 

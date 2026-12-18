@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="210" viewBox="0 0 590 210" role="img" aria-label="PaperWorld">
+  <style>
+    text { font-family:'JetBrains Mono',Consolas,'Courier New',monospace; }
+    .border { stroke-dasharray:1600; stroke-dashoffset:1600; animation:draw 3.2s ease-out forwards; }
+    @keyframes draw { to { stroke-dashoffset:0; } }
+    .pulse { animation:pulse 2.6s ease-in-out infinite; }
+    @keyframes pulse { 0%,100%{opacity:.4} 50%{opacity:1} }
+    .rise { opacity:0; animation:rise .9s ease-out forwards; }
+    @keyframes rise { from{opacity:0;transform:translateY(10px)} to{opacity:1;transform:translateY(0)} }
+  </style>
+  <rect x="4" y="4" width="582" height="202" rx="12" fill="#0D1117"/>
+  <rect class="border" x="4" y="4" width="582" height="202" rx="12" fill="none" stroke="#00C853" stroke-width="2"/>
+  <rect x="4" y="4" width="10" height="202" fill="#00C853"/>
+  <rect x="470" y="36" width="22" height="22" fill="#00C853" opacity="0.25" class="pulse" style="animation-delay:0.0s"/><rect x="496" y="36" width="22" height="22" fill="#00C853" opacity="0.43" class="pulse" style="animation-delay:0.25s"/><rect x="522" y="36" width="22" height="22" fill="#00C853" opacity="0.61" class="pulse" style="animation-delay:0.5s"/><rect x="548" y="36" width="22" height="22" fill="#00C853" opacity="0.79" class="pulse" style="animation-delay:0.75s"/><rect x="470" y="62" width="22" height="22" fill="#00C853" opacity="0.97" class="pulse" style="animation-delay:1.0s"/><rect x="496" y="62" width="22" height="22" fill="#00C853" opacity="1.15" class="pulse" style="animation-delay:1.25s"/><rect x="522" y="62" width="22" height="22" fill="#00C853" opacity="1.33" class="pulse" style="animation-delay:1.5s"/><rect x="548" y="62" width="22" height="22" fill="#00C853" opacity="1.51" class="pulse" style="animation-delay:1.75s"/><rect x="470" y="88" width="22" height="22" fill="#00C853" opacity="1.69" class="pulse" style="animation-delay:2.0s"/><rect x="496" y="88" width="22" height="22" fill="#00C853" opacity="1.8699999999999999" class="pulse" style="animation-delay:2.25s"/><rect x="522" y="88" width="22" height="22" fill="#00C853" opacity="2.05" class="pulse" style="animation-delay:2.5s"/><rect x="548" y="88" width="22" height="22" fill="#00C853" opacity="2.23" class="pulse" style="animation-delay:2.75s"/>
+  <text class="rise" style="animation-delay:.2s" x="40" y="66" font-size="30" font-weight="700" fill="#F4F1E8">PaperWorld</text>
+  <text class="rise" style="animation-delay:.45s" x="40" y="104" font-size="17" fill="#8B949E">Conquista de território nos 27 estados · LAN até 8</text>
+  <text class="rise" style="animation-delay:.7s" x="40" y="150" font-size="16" fill="#00C853">Python  ·  Pygame  ·  TCP  ·  286 testes</text>
+  <rect x="40" y="168" width="54" height="4" fill="#F5B301" class="pulse"/>
+</svg>

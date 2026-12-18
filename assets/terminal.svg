@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="Terminal whsv.territorio">
+  <style>
+    text { font-family:'JetBrains Mono',Consolas,'Courier New',monospace; font-size:21px; }
+    .line { opacity:0; animation:show .01s steps(1) forwards; }
+    @keyframes show { to { opacity:1; } }
+    .blink { animation:blink 1.1s steps(1) infinite; }
+    @keyframes blink { 0%,55%{opacity:1} 56%,100%{opacity:0} }
+    .pulse { animation:pulse 2.6s ease-in-out infinite; }
+    @keyframes pulse { 0%,100%{opacity:.45} 50%{opacity:1} }
+  </style>
+  <rect x="8" y="8" width="1184" height="504" rx="12" fill="#0D1117" stroke="#1F6F43" stroke-width="2"/>
+  <rect x="8" y="8" width="1184" height="46" rx="12" fill="#111A14"/>
+  <circle cx="40" cy="31" r="7" fill="#00C853" class="pulse"/>
+  <circle cx="66" cy="31" r="7" fill="#F5B301" class="pulse" style="animation-delay:.6s"/>
+  <circle cx="92" cy="31" r="7" fill="#F4F1E8" class="pulse" style="animation-delay:1.2s"/>
+  <text x="124" y="39" fill="#8B949E" font-size="18">whsv@territorio: ~/perfil</text>
+<text class="line" style="animation-delay:0s" x="48" y="86" fill="#00C853">&gt; iniciando whsv.territorio ...</text>
+<text class="line" style="animation-delay:1.2s" x="48" y="120" fill="#F4F1E8">[ OK ] perfil carregado ............ Walter Henrique &lt;whsv&gt;</text>
+<text class="line" style="animation-delay:2.2s" x="48" y="154" fill="#F4F1E8">[ OK ] módulo Android .............. Kotlin + Jetpack Compose</text>
+<text class="line" style="animation-delay:3.2s" x="48" y="188" fill="#F4F1E8">[ OK ] módulo jogos ................ Python + Pygame</text>
+<text class="line" style="animation-delay:4.2s" x="48" y="222" fill="#F4F1E8">[ OK ] módulo tempo real ........... WebRTC + TCP/LAN</text>
+<text class="line" style="animation-delay:5.2s" x="48" y="256" fill="#F4F1E8">[ OK ] módulo hardware ............. SystemVerilog + FPGA</text>
+<text class="line" style="animation-delay:6.2s" x="48" y="290" fill="#F4F1E8">[ OK ] módulo IA ................... agentes + skills + IA local</text>
+<text class="line" style="animation-delay:7.4s" x="48" y="324" fill="#F5B301">CARGO       : desenvolvedor — CIn/UFPE</text>
+<text class="line" style="animation-delay:8.2s" x="48" y="358" fill="#F5B301">CONSTRUINDO : PaperWorld · AniStream · Walter Finance</text>
+<text class="line" style="animation-delay:9.0s" x="48" y="392" fill="#F5B301">FOCO        : apps Android, eletrônica digital, tempo real</text>
+<text class="line" style="animation-delay:9.8s" x="48" y="426" fill="#00C853">STATUS      : NO AR</text>
+  <text class="line" style="animation-delay:10.8s" x="48" y="462" fill="#00C853">&gt; aguardando o próximo território... <tspan class="blink">█</tspan></text>
+</svg>
