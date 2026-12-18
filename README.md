@@ -142,12 +142,19 @@ sincronização de estado e pelos bots.
 | **status** | Painel público de status e progresso do PaperWorld | HTML · JSON | [repositório](https://github.com/Walter-Henri/status) |
 | **ollama-ubuntu** | Automação em Shell para ambiente local de IA | Shell | [repositório](https://github.com/Walter-Henri/ollama-ubuntu) |
 
-**Também construí** *(código privado, descrição pública)*:
+**Projetos pessoais** *(código privado, citados pelo que provam)*:
 
-- **App do Restaurante Universitário da UFPE** — saldo, cardápio e recarga
-  via Pix; Kotlin + Jetpack no Android, versão web em React/TypeScript.
-- **App Android/Android TV de catálogo e reprodução de mídia** — favoritos,
-  downloads offline e navegação por controle remoto; Kotlin + Room.
+- **AniStream** — streaming de animes para celular e Smart TV: catálogo,
+  favoritos, downloads offline e navegação por controle remoto;
+  Kotlin + Room + Media3, já na v2.0.0.
+- **Cliente IPTV para Android/Android TV** — listas, reprodução com
+  Media3/ExoPlayer e arquitetura modular (core/data/business);
+  Kotlin + Jetpack Compose.
+- **RU-Client** — app do Restaurante Universitário da UFPE: saldo,
+  cardápio e recarga via Pix; Kotlin + Jetpack no Android, versão web em
+  React/TypeScript, com CI/CD e releases automáticas.
+- **QAcademic** — app Android pessoal para acompanhar a vida acadêmica
+  (notas, horários e avisos do portal do estudante); Kotlin.
 - **Sistema web para uma comunidade local** — Next.js + TypeScript + Tailwind.
 - **Coleção pessoal de skills de IA** — tarefas acadêmicas (ABNT/UFPE),
   currículos e documentação técnica.
@@ -169,10 +176,10 @@ cronologia e continuidade documentados.
 
 O que os projetos provam, além da stack:
 
-- **Apps Android são meu formato favorito** — Kotlin + Jetpack, do app do
-  Restaurante Universitário da UFPE (CI/CD com releases automáticas) a um
-  app de mídia para celular e Android TV com downloads offline. É o formato
-  que eu repito, não um experimento.
+- **Apps Android são meu formato favorito** — Kotlin + Jetpack/Compose, do
+  RU-Client (CI/CD com releases automáticas) ao AniStream, streaming de
+  animes para celular e Smart TV, e a um cliente IPTV para Android TV.
+  É o formato que eu repito, não um experimento.
 - **Eletrônica digital e hardware** — SystemVerilog sintetizável em FPGA
   (placa Terasic DE2-115: máquina de estados, debounce, displays de
   7 segmentos) e arquitetura de computadores construída do zero, da porta
