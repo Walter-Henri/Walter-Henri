@@ -10,7 +10,7 @@
 
 <br />
 
-<img src="https://img.shields.io/badge/STATUS-ONLINE-00C853?style=for-the-badge&labelColor=0D1117" alt="Status: online" />
+<img src="https://img.shields.io/badge/STATUS-NO%20AR-00C853?style=for-the-badge&labelColor=0D1117" alt="Status: no ar" />
 <img src="https://img.shields.io/badge/RECIFE%2FPE-BRASIL-F5B301?style=for-the-badge&labelColor=0D1117" alt="Recife/PE, Brasil" />
 <img src="https://img.shields.io/badge/CIn-UFPE-F4F1E8?style=for-the-badge&labelColor=0D1117" alt="CIn/UFPE" />
 
@@ -18,7 +18,7 @@
 
 <div align="center"><img src="./assets/divider.svg" alt="" width="100%" /></div>
 
-## `01 // IDENTITY`
+## `01 // IDENTIDADE`
 
 ```python
 class WalterHenrique:
@@ -45,7 +45,7 @@ todo dia.
 
 ---
 
-## `02 // TECH_STACK`
+## `02 // TECNOLOGIAS`
 
 **Jogos e lógica**
 
@@ -89,25 +89,25 @@ todo dia.
 ## `03 // TERMINAL`
 
 ```bash
-> booting whsv.territorio ...
+> iniciando whsv.territorio ...
 
 [ OK ] perfil carregado ............ Walter Henrique <whsv>
 [ OK ] módulo jogos ................ Python + Pygame
 [ OK ] módulo tempo real ........... WebRTC + TCP/LAN
 [ OK ] módulo mobile ............... Kotlin + Android
 
-ROLE        : desenvolvedor — CIn/UFPE
-STACK       : Python · JavaScript · Kotlin
-BUILDING    : PaperWorld (Paper.io)
-FOCUS       : multiplayer, redes, sistemas em tempo real
-STATUS      : ONLINE
+CARGO       : desenvolvedor — CIn/UFPE
+TECNOLOGIAS : Python · JavaScript · Kotlin
+CONSTRUINDO : PaperWorld (Paper.io)
+FOCO        : multiplayer, redes, sistemas em tempo real
+STATUS      : NO AR
 
 > aguardando o próximo território... █
 ```
 
 ---
 
-## `04 // FEATURED_PROJECT`
+## `04 // PROJETO_EM_DESTAQUE`
 
 ### ▦ PaperWorld — Paper.io
 
@@ -131,7 +131,7 @@ sincronização de estado e pelos bots.
 
 ---
 
-## `05 // PROJECT_ARCHIVE`
+## `05 // ARQUIVO_DE_PROJETOS`
 
 | Projeto | O que é | Stack | Acesso |
 |---|---|---|---|
@@ -181,7 +181,7 @@ cronologia e continuidade documentados.
 
 <div align="center"><img src="./assets/divider.svg" alt="" width="100%" /></div>
 
-## `06 // COMPETENCIES`
+## `06 // COMPETÊNCIAS`
 
 O que os projetos provam, além da stack:
 
@@ -221,7 +221,7 @@ O que os projetos provam, além da stack:
 
 ---
 
-## `07 // SYSTEM_METRICS`
+## `07 // MÉTRICAS_DO_SISTEMA`
 
 <div align="center">
 
@@ -236,7 +236,7 @@ O que os projetos provam, além da stack:
 
 ---
 
-## `08 // CONTRIBUTION_MATRIX`
+## `08 // MATRIZ_DE_CONTRIBUIÇÕES`
 
 <div align="center">
 
@@ -246,7 +246,7 @@ O que os projetos provam, além da stack:
 
 <div align="center"><img src="./assets/divider.svg" alt="" width="100%" /></div>
 
-## `09 // CONNECT`
+## `09 // CONTATO`
 
 <div align="center">
 
