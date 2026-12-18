@@ -16,7 +16,7 @@
 
 </div>
 
----
+<div align="center"><img src="./assets/divider.svg" alt="" width="100%" /></div>
 
 ## `01 // IDENTITY`
 
@@ -179,7 +179,7 @@ continuidade levada a sério e animação seletiva nas cenas-chave. E mantenho
 worldbuilding e escrita de fantasia de longa duração, com cânone,
 cronologia e continuidade documentados.
 
----
+<div align="center"><img src="./assets/divider.svg" alt="" width="100%" /></div>
 
 ## `06 // COMPETENCIES`
 
@@ -244,7 +244,7 @@ O que os projetos provam, além da stack:
 
 </div>
 
----
+<div align="center"><img src="./assets/divider.svg" alt="" width="100%" /></div>
 
 ## `09 // CONNECT`
 

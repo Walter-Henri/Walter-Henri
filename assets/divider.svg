@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="26" viewBox="0 0 1200 26" role="img" aria-hidden="true">
+  <style>
+    .flow { stroke-dasharray: 14 10; animation: flow 1.6s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -24; } }
+    .dot { animation: travel 7s ease-in-out infinite; }
+    @keyframes travel {
+      0% { transform: translateX(0); opacity: 0; }
+      6% { opacity: 1; }
+      88% { transform: translateX(1152px); opacity: 1; }
+      96%, 100% { transform: translateX(1152px); opacity: 0; }
+    }
+  </style>
+  <line x1="8" y1="13" x2="1192" y2="13" stroke="#1F6F43" stroke-width="2"/>
+  <line class="flow" x1="8" y1="13" x2="1192" y2="13" stroke="#00C853" stroke-width="2" opacity=".65"/>
+  <g class="dot">
+    <rect x="16" y="5" width="16" height="16" rx="3" fill="#F5B301"/>
+    <rect x="20" y="9" width="8" height="8" rx="2" fill="#0D1117"/>
+  </g>
+</svg>
