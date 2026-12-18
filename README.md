@@ -24,6 +24,7 @@
 class WalterHenrique:
     nome       = "Walter Henrique <whsv>"
     base       = "CIn/UFPE — Recife/PE"
+    origem     = "secretariado executivo → organização como competência"
     stack      = ["Python", "Pygame", "JavaScript", "WebRTC", "Kotlin"]
     construindo = "PaperWorld (Paper.io) — jogo de conquista de território"
     interesses = ["apps Android", "eletrônica digital e hardware",
@@ -193,6 +194,14 @@ O que os projetos provam, além da stack:
   changelog e documentação em praticamente todo projeto; editor de skin
   pixel-art com prévia em tempo real; e um curso autoral de arquitetura de
   computadores, porque explicar é parte de aprender.
+- **Documentação e organização são assinatura, não etapa final** — venho do
+  **secretariado executivo**, onde organização é competência central, e
+  trouxe isso para o código: READMEs estruturados como documento, diagramas
+  de arquitetura e de máquina de estados, site de arquitetura do
+  PaperWorld, painel público de status, design system, auditoria de
+  acessibilidade documentada e changelog disciplinado. Projeto meu se
+  explica sozinho: quem abre o repositório entende o que é, como funciona e
+  em que pé está, sem precisar me perguntar.
 
 ---
 
