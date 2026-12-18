@@ -1,16 +1,200 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Walter-Henri/Walter-Henri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./assets/banner.svg" alt="Walter Henrique — desenvolvedor, CIn/UFPE, Recife" width="100%" />
 
-Here are some ideas to get you started:
+<br />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+<a href="https://github.com/Walter-Henri">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=900&color=00C853&center=true&vCenter=true&width=760&lines=Desenvolvedor+%C2%B7+CIn%2FUFPE+%C2%B7+Recife;Python+%2B+Pygame+%C2%B7+JavaScript+%2B+WebRTC;Construindo+o+PaperWorld+%28Paper.io%29;Multiplayer+LAN+%C2%B7+redes+%C2%B7+tempo+real;Territ%C3%B3rio+conquistado%2C+linha+a+linha" alt="Desenvolvedor no CIn/UFPE — Python, Pygame, JavaScript, WebRTC — construindo o PaperWorld" />
+</a>
+
+<br />
+
+<img src="https://img.shields.io/badge/STATUS-ONLINE-00C853?style=for-the-badge&labelColor=0D1117" alt="Status: online" />
+<img src="https://img.shields.io/badge/RECIFE%2FPE-BRASIL-F5B301?style=for-the-badge&labelColor=0D1117" alt="Recife/PE, Brasil" />
+<img src="https://img.shields.io/badge/CIn-UFPE-F4F1E8?style=for-the-badge&labelColor=0D1117" alt="CIn/UFPE" />
+
+</div>
+
+---
+
+## `01 // IDENTITY`
+
+```python
+class WalterHenrique:
+    nome       = "Walter Henrique <whsv>"
+    base       = "CIn/UFPE — Recife/PE"
+    stack      = ["Python", "Pygame", "JavaScript", "WebRTC", "Kotlin"]
+    construindo = "PaperWorld (Paper.io) — jogo de conquista de território"
+    interesses = ["multiplayer e redes", "tempo real", "jogos",
+                  "mapas e dados públicos", "segurança da informação",
+                  "ferramentas web", "automação e IA"]
+    regra      = "modularizar: algo simples mal implementado vira um grande problema"
+    mindset    = "território conquistado, linha a linha"
+```
+
+Desenvolvedor em formação no **Centro de Informática da UFPE**. Meu trabalho
+gira em torno de sistemas que respondem em tempo real: um jogo com
+multiplayer LAN autoritativo, um controle remoto de slides que conecta
+celular e PC direto pelo navegador e ferramentas que eu mesmo uso todo dia.
+
+---
+
+## `02 // TECH_STACK`
+
+**Jogos e lógica**
+
+<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00C853" alt="Python" />
+<img src="https://img.shields.io/badge/Pygame-0D1117?style=for-the-badge&logo=pygame&logoColor=F5B301" alt="Pygame" />
+<img src="https://img.shields.io/badge/pytest-0D1117?style=for-the-badge&logo=pytest&logoColor=F4F1E8" alt="pytest" />
+
+**Web e tempo real**
+
+<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F5B301" alt="JavaScript" />
+<img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=F4F1E8" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=00C853" alt="CSS3" />
+<img src="https://img.shields.io/badge/WebRTC-0D1117?style=for-the-badge&logo=webrtc&logoColor=00C853" alt="WebRTC" />
+<img src="https://img.shields.io/badge/TCP%2FSockets-0D1117?style=for-the-badge&logoColor=F4F1E8" alt="TCP / Sockets" />
+<img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=00C853" alt="TypeScript" />
+<img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=F4F1E8" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=F4F1E8" alt="Next.js" />
+<img src="https://img.shields.io/badge/Tailwind%20CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=00C853" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Leaflet-0D1117?style=for-the-badge&logo=leaflet&logoColor=00C853" alt="Leaflet" />
+
+**Mobile**
+
+<img src="https://img.shields.io/badge/Kotlin-0D1117?style=for-the-badge&logo=kotlin&logoColor=F5B301" alt="Kotlin" />
+<img src="https://img.shields.io/badge/Android-0D1117?style=for-the-badge&logo=android&logoColor=00C853" alt="Android" />
+<img src="https://img.shields.io/badge/Jetpack%20Compose-0D1117?style=for-the-badge&logo=jetpackcompose&logoColor=F4F1E8" alt="Jetpack Compose" />
+
+**Ferramentas e deploy**
+
+<img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F5B301" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=F4F1E8" alt="GitHub" />
+<img src="https://img.shields.io/badge/Vercel-0D1117?style=for-the-badge&logo=vercel&logoColor=F4F1E8" alt="Vercel" />
+
+---
+
+## `03 // TERMINAL`
+
+```bash
+> booting whsv.territorio ...
+
+[ OK ] perfil carregado ............ Walter Henrique <whsv>
+[ OK ] módulo jogos ................ Python + Pygame
+[ OK ] módulo tempo real ........... WebRTC + TCP/LAN
+[ OK ] módulo mobile ............... Kotlin + Android
+
+ROLE        : desenvolvedor — CIn/UFPE
+STACK       : Python · JavaScript · Kotlin
+BUILDING    : PaperWorld (Paper.io)
+FOCUS       : multiplayer, redes, sistemas em tempo real
+STATUS      : ONLINE
+
+> aguardando o próximo território... █
+```
+
+---
+
+## `04 // FEATURED_PROJECT`
+
+### ▦ PaperWorld — Paper.io
+
+Clone de Paper.io em **Python + Pygame**: conquiste território sobre os
+mapas dos **27 estados brasileiros** (ordenados por área geográfica real),
+contra bots ou em **multiplayer LAN** com host autoritativo via TCP —
+formatos 1v1, 2v2, 4v4 e todos-contra-todos, com bots preenchendo os
+lugares vazios. Skins personalizadas, sprites via JSON e **286 testes**
+cobrindo **35 módulos**. Desenvolvido com o Grupo 9 do CIn/UFPE; sou o
+desenvolvedor principal e o responsável pelo multiplayer, pela
+sincronização de estado e pelos bots.
+
+<img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=00C853" alt="Python" />
+<img src="https://img.shields.io/badge/Pygame-0D1117?style=flat-square&logo=pygame&logoColor=F5B301" alt="Pygame" />
+<img src="https://img.shields.io/badge/TCP%20LAN-0D1117?style=flat-square&logoColor=F4F1E8" alt="TCP LAN" />
+<img src="https://img.shields.io/badge/STATUS-EM%20EVOLU%C3%87%C3%83O-00C853?style=flat-square&labelColor=0D1117" alt="Status: em evolução" />
+
+<a href="https://github.com/Walter-Henri/Paper.io"><img src="https://img.shields.io/badge/ABRIR%20REPOSIT%C3%93RIO-00C853?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=F4F1E8" alt="Abrir repositório do Paper.io" /></a>
+<a href="https://arvore-paper.vercel.app/"><img src="https://img.shields.io/badge/ARQUITETURA%20DO%20PROJETO-F5B301?style=for-the-badge&labelColor=0D1117&logo=vercel&logoColor=0D1117" alt="Site de arquitetura do Paper.io" /></a>
+<a href="https://status-weld-phi.vercel.app/"><img src="https://img.shields.io/badge/PAINEL%20DE%20STATUS-F4F1E8?style=for-the-badge&labelColor=0D1117" alt="Painel de status do Paper.io" /></a>
+
+---
+
+## `05 // PROJECT_ARCHIVE`
+
+| Projeto | O que é | Stack | Acesso |
+|---|---|---|---|
+| **SlideSync** | Controle remoto de slides: o celular comanda a apresentação no PC, com prévia do próximo slide, notas, caneta e transferência de arquivos | JavaScript · PeerJS/WebRTC · PDF.js · PWA | [usar agora](https://slide-controle.vercel.app) |
+| **CAD — Mapa de Riscos · Recife** | Mapa interativo de áreas de deslizamento e alagamento do Recife, com dados públicos rastreáveis e exportação CSV/GeoJSON | JavaScript · Leaflet | [repositório](https://github.com/Walter-Henri/CAD) |
+| **CAD1 — Mutirão · Recife** | Mapa colaborativo em que moradores marcam e priorizam problemas do bairro — protótipo do coletivo soluCINona (CIn-UFPE) | JavaScript · Leaflet | [repositório](https://github.com/Walter-Henri/CAD1) |
+| **SafeCrackPro** | Projeto em hardware digital | SystemVerilog | [repositório](https://github.com/Walter-Henri/SafeCrackPro) |
+| **status** | Painel público de status e progresso do PaperWorld | HTML · JSON | [repositório](https://github.com/Walter-Henri/status) |
+| **ollama-ubuntu** | Automação em Shell para ambiente local de IA | Shell | [repositório](https://github.com/Walter-Henri/ollama-ubuntu) |
+
+**Também construí** *(código privado, descrição pública)*:
+
+- **App do Restaurante Universitário da UFPE** — saldo, cardápio e recarga
+  via Pix; Kotlin + Jetpack no Android, versão web em React/TypeScript.
+- **App Android/Android TV de catálogo e reprodução de mídia** — favoritos,
+  downloads offline e navegação por controle remoto; Kotlin + Room.
+- **Sistema web para uma comunidade local** — Next.js + TypeScript + Tailwind.
+- **Coleção pessoal de skills de IA** — tarefas acadêmicas (ABNT/UFPE),
+  currículos e documentação técnica.
+- **Protótipo de app web de agenda e tarefas** com dashboards — HTML/CSS/JS + Chart.js.
+
+**Estudos em andamento:** arquitetura de computadores construindo um
+computador do zero, da porta NAND à CPU (Nand2Tetris); fundamentos de
+programação em Python.
+
+Fora do código, produzo o **Aelora**, um canal de vídeos gerados com IA:
+um mundo de fantasia em que eu sou o deus — história persistente,
+continuidade levada a sério e animação seletiva nas cenas-chave. E mantenho
+worldbuilding e escrita de fantasia de longa duração, com cânone,
+cronologia e continuidade documentados.
+
+---
+
+## `06 // SYSTEM_METRICS`
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Walter-Henri&show_icons=true&bg_color=0D1117&title_color=00C853&text_color=F4F1E8&icon_color=F5B301&border_color=1F6F43" alt="Estatísticas do GitHub de Walter-Henri" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Walter-Henri&layout=compact&bg_color=0D1117&title_color=00C853&text_color=F4F1E8&border_color=1F6F43" alt="Linguagens mais usadas por Walter-Henri" height="165" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=Walter-Henri&background=0D1117&border=1F6F43&stroke=1F6F43&ring=F5B301&fire=F5B301&currStreakNum=F4F1E8&sideNums=F4F1E8&currStreakLabel=00C853&sideLabels=F4F1E8&dates=8B949E" alt="Sequência de contribuições de Walter-Henri" />
+
+</div>
+
+---
+
+## `07 // CONTRIBUTION_MATRIX`
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/00C853/Walter-Henri" alt="Mapa de contribuições de Walter-Henri" width="100%" />
+
+</div>
+
+---
+
+## `08 // CONNECT`
+
+<div align="center">
+
+<a href="https://github.com/Walter-Henri"><img src="https://img.shields.io/badge/GitHub-Walter--Henri-0D1117?style=for-the-badge&logo=github&logoColor=00C853" alt="GitHub: Walter-Henri" /></a>
+<a href="https://slide-controle.vercel.app"><img src="https://img.shields.io/badge/SlideSync-AO%20VIVO-0D1117?style=for-the-badge&logo=vercel&logoColor=F5B301" alt="SlideSync ao vivo" /></a>
+<a href="https://arvore-paper.vercel.app/"><img src="https://img.shields.io/badge/PaperWorld-ARQUITETURA-0D1117?style=for-the-badge&logoColor=F4F1E8" alt="Arquitetura do PaperWorld" /></a>
+
+<!-- Troque pelos seus links reais e descomente:
+<a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00C853" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/SEU-USUARIO"><img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=F5B301" alt="Instagram" /></a>
 -->
+
+<br />
+<br />
+
+<sub><code>whsv.territorio</code> · Recife/PE · território conquistado, linha a linha █</sub>
+
+</div>
