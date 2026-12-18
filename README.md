@@ -26,17 +26,21 @@ class WalterHenrique:
     base       = "CIn/UFPE — Recife/PE"
     stack      = ["Python", "Pygame", "JavaScript", "WebRTC", "Kotlin"]
     construindo = "PaperWorld (Paper.io) — jogo de conquista de território"
-    interesses = ["multiplayer e redes", "tempo real", "jogos",
-                  "mapas e dados públicos", "segurança da informação",
-                  "ferramentas web", "automação e IA"]
+    interesses = ["apps Android", "eletrônica digital e hardware",
+                  "informática em geral", "agentes de IA e automação",
+                  "multiplayer e redes", "segurança da informação",
+                  "mapas e dados públicos", "jogos"]
     regra      = "modularizar: algo simples mal implementado vira um grande problema"
     mindset    = "território conquistado, linha a linha"
 ```
 
-Desenvolvedor em formação no **Centro de Informática da UFPE**. Meu trabalho
-gira em torno de sistemas que respondem em tempo real: um jogo com
-multiplayer LAN autoritativo, um controle remoto de slides que conecta
-celular e PC direto pelo navegador e ferramentas que eu mesmo uso todo dia.
+Desenvolvedor em formação no **Centro de Informática da UFPE**. Gosto de
+**informática em geral** — do hardware ao agente de IA — e de criar
+**apps Android**, meu formato favorito. Meu trabalho gira em torno de
+sistemas que respondem: um jogo com multiplayer LAN autoritativo, um
+controle remoto de slides que conecta celular e PC direto pelo navegador,
+mapas de dados públicos da minha cidade e ferramentas que eu mesmo uso
+todo dia.
 
 ---
 
@@ -66,6 +70,12 @@ celular e PC direto pelo navegador e ferramentas que eu mesmo uso todo dia.
 <img src="https://img.shields.io/badge/Kotlin-0D1117?style=for-the-badge&logo=kotlin&logoColor=F5B301" alt="Kotlin" />
 <img src="https://img.shields.io/badge/Android-0D1117?style=for-the-badge&logo=android&logoColor=00C853" alt="Android" />
 <img src="https://img.shields.io/badge/Jetpack%20Compose-0D1117?style=for-the-badge&logo=jetpackcompose&logoColor=F4F1E8" alt="Jetpack Compose" />
+
+**Hardware e eletrônica digital**
+
+<img src="https://img.shields.io/badge/SystemVerilog-0D1117?style=for-the-badge&logoColor=F5B301" alt="SystemVerilog" />
+<img src="https://img.shields.io/badge/FPGA-0D1117?style=for-the-badge&logoColor=00C853" alt="FPGA" />
+<img src="https://img.shields.io/badge/Arquitetura%20de%20Computadores-0D1117?style=for-the-badge&logoColor=F4F1E8" alt="Arquitetura de computadores" />
 
 **Ferramentas e deploy**
 
@@ -154,7 +164,39 @@ cronologia e continuidade documentados.
 
 ---
 
-## `06 // SYSTEM_METRICS`
+## `06 // COMPETENCIES`
+
+O que os projetos provam, além da stack:
+
+- **Apps Android são meu formato favorito** — Kotlin + Jetpack, do app do
+  Restaurante Universitário da UFPE (CI/CD com releases automáticas) a um
+  app de mídia para celular e Android TV com downloads offline. É o formato
+  que eu repito, não um experimento.
+- **Eletrônica digital e hardware** — SystemVerilog sintetizável em FPGA
+  (placa Terasic DE2-115: máquina de estados, debounce, displays de
+  7 segmentos) e arquitetura de computadores construída do zero, da porta
+  NAND à CPU.
+- **Tempo real e redes** — multiplayer LAN com host autoritativo e
+  sincronização de estado; controle remoto via WebRTC P2P com fallback
+  TURN e reconexão.
+- **Mapas e dados da minha cidade** — áreas de risco e problemas de bairro
+  do Recife com Leaflet e GeoJSON, dados rastreáveis e acessibilidade
+  (alvo WCAG 2.2 AA, testado em Chromium real).
+- **Agentes de IA e automação** — skills autorais para tarefas acadêmicas,
+  IA local e bots com dificuldade progressiva. É também o que domina meus
+  repositórios com estrela: 23 de 37 são de IA, agentes e skills, seguidos
+  por segurança e Android.
+- **Segurança e privacidade por desenho** — arquivo que nunca sai do
+  computador do usuário, acesso com PIN, localização aproximada e nome
+  oculto onde o dado é de morador.
+- **Processo e criatividade** — testes automatizados, arquitetura modular,
+  changelog e documentação em praticamente todo projeto; editor de skin
+  pixel-art com prévia em tempo real; e um curso autoral de arquitetura de
+  computadores, porque explicar é parte de aprender.
+
+---
+
+## `07 // SYSTEM_METRICS`
 
 <div align="center">
 
@@ -169,7 +211,7 @@ cronologia e continuidade documentados.
 
 ---
 
-## `07 // CONTRIBUTION_MATRIX`
+## `08 // CONTRIBUTION_MATRIX`
 
 <div align="center">
 
@@ -179,7 +221,7 @@ cronologia e continuidade documentados.
 
 ---
 
-## `08 // CONNECT`
+## `09 // CONNECT`
 
 <div align="center">
 
