@@ -155,6 +155,15 @@ sincronização de estado e pelos bots.
   React/TypeScript, com CI/CD e releases automáticas.
 - **QAcademic** — app Android pessoal para acompanhar a vida acadêmica
   (notas, horários e avisos do portal do estudante); Kotlin.
+- **Walter Finance** — app Android pessoal de finanças, offline-first, com
+  sincronização via Google Sheets e análise por IA (nuvem e modelo local
+  no aparelho); Kotlin + Jetpack Compose, Clean Architecture e Room.
+- **Auditoria de segurança web** — extensão de navegador pessoal com
+  bateria automatizada de testes de segurança, correlação de achados e
+  relatórios exportáveis; JavaScript (Manifest V3) + Rust/WASM.
+- **Criptografia aplicada em Rust** — estudos de curvas elípticas
+  (secp256k1), hashing e busca paralela de alta performance, com build
+  otimizado (LTO).
 - **Sistema web para uma comunidade local** — Next.js + TypeScript + Tailwind.
 - **Coleção pessoal de skills de IA** — tarefas acadêmicas (ABNT/UFPE),
   currículos e documentação técnica.
