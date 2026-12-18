@@ -5,7 +5,7 @@
 <br />
 
 <a href="https://github.com/Walter-Henri">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=900&color=00C853&center=true&vCenter=true&width=760&lines=Desenvolvedor+%C2%B7+CIn%2FUFPE+%C2%B7+Recife;Python+%2B+Pygame+%C2%B7+JavaScript+%2B+WebRTC;Construindo+o+PaperWorld+%28Paper.io%29;Multiplayer+LAN+%C2%B7+redes+%C2%B7+tempo+real;Territ%C3%B3rio+conquistado%2C+linha+a+linha" alt="Desenvolvedor no CIn/UFPE — Python, Pygame, JavaScript, WebRTC — construindo o PaperWorld" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=900&color=00C853&center=true&vCenter=true&width=760&lines=Desenvolvedor+%C2%B7+CIn%2FUFPE+%C2%B7+Recife;Apps+Android+%C2%B7+Kotlin+%2B+Jetpack+Compose;Python+%2B+Pygame+%C2%B7+JavaScript+%2B+WebRTC;Construindo+PaperWorld+%C2%B7+AniStream+%C2%B7+Walter+Finance;Eletr%C3%B4nica+digital+%C2%B7+agentes+de+IA+%C2%B7+tempo+real;Territ%C3%B3rio+conquistado%2C+linha+a+linha" alt="Desenvolvedor no CIn/UFPE — apps Android com Kotlin, Python, JavaScript — construindo PaperWorld, AniStream e Walter Finance" />
 </a>
 
 <br />
