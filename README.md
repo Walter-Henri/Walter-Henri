@@ -225,6 +225,11 @@ O que os projetos provam, além da stack:
 
 ## `07 // MÉTRICAS_DO_SISTEMA`
 
+<div align="center"><img src="./assets/metricas.svg" alt="Painel animado de métricas: contribuições, commits, repositórios, sequência e linguagens" width="100%" /></div>
+
+<div align="center"><sub>indicadores ao vivo, atualizados pelos serviços externos:</sub></div>
+
+
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=Walter-Henri&show_icons=true&bg_color=0D1117&title_color=00C853&text_color=F4F1E8&icon_color=F5B301&border_color=1F6F43" alt="Estatísticas do GitHub de Walter-Henri" height="165" />
