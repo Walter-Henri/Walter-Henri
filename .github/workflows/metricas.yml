@@ -1,0 +1,34 @@
+name: atualizar painel de métricas
+
+on:
+  schedule:
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: gerar painel com números atuais
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/gerar_metricas.py
+
+      - name: publicar se algo mudou
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/metricas.svg scripts/metricas_estado.json
+          if git diff --cached --quiet; then
+            echo "sem mudança nos números"
+          else
+            git commit -m "docs: painel de métricas atualizado [skip ci]"
+            git push
+          fi
