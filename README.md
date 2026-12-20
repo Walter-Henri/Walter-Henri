@@ -232,7 +232,6 @@ O que os projetos provam, além da stack:
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/00C853/Walter-Henri" alt="Mapa de contribuições de Walter-Henri" width="100%" />
 
 <div align="center"><img src="https://raw.githubusercontent.com/Walter-Henri/Walter-Henri/output/snake.svg" alt="Snake comendo as contribuições de Walter-Henri" width="100%" /></div>
 
