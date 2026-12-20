@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-label="Cartão de identidade de Walter Henrique">
+  <style>
+    text { font-family:'JetBrains Mono',Consolas,'Courier New',monospace; }
+    .pulse { animation:pulse 2.2s ease-in-out infinite; }
+    @keyframes pulse { 0%,100%{opacity:.35} 50%{opacity:1} }
+    .blink { animation:blink 1.1s steps(1) infinite; }
+    @keyframes blink { 0%,55%{opacity:1} 56%,100%{opacity:0} }
+    .rise { opacity:0; animation:rise .9s ease-out forwards; }
+    @keyframes rise { from{opacity:0;transform:translateY(10px)} to{opacity:1;transform:translateY(0)} }
+    .flow { stroke-dasharray:14 10; animation:flow 1.6s linear infinite; }
+    @keyframes flow { to{stroke-dashoffset:-24} }
+    .bar { transform-origin:left center; transform-box:fill-box; animation:fill 1.6s cubic-bezier(.22,1,.36,1) both; }
+    @keyframes fill { from{transform:scaleX(0)} to{transform:scaleX(1)} }
+</style>
+  <rect x="8" y="8" width="1184" height="524" rx="14" fill="#0D1117" stroke="#1F6F43" stroke-width="2"/>
+  <rect x="8" y="8" width="1184" height="52" rx="14" fill="#111A14"/>
+  <circle cx="42" cy="34" r="7" fill="#00C853" class="pulse"/>
+  <circle cx="68" cy="34" r="7" fill="#F5B301" class="pulse" style="animation-delay:.6s"/>
+  <circle cx="94" cy="34" r="7" fill="#F4F1E8" class="pulse" style="animation-delay:1.2s"/>
+  <text x="126" y="42" font-size="19" fill="#8B949E">identidade.py — WalterHenrique</text>
+  <text class="rise" x="48" y="104" font-size="23" fill="#F5B301">class <tspan fill="#F4F1E8" font-weight="700">WalterHenrique</tspan>:</text>
+  <text class="rise" style="animation-delay:0.25s" x="64" y="146" font-size="22"><tspan fill="#8B949E">nome</tspan><tspan fill="#1F6F43"> = </tspan><tspan fill="#F4F1E8">"Walter Henrique &lt;whsv&gt;"</tspan></text>
+<text class="rise" style="animation-delay:0.47s" x="64" y="186" font-size="22"><tspan fill="#8B949E">base</tspan><tspan fill="#1F6F43"> = </tspan><tspan fill="#F4F1E8">"CIn/UFPE — Recife/PE"</tspan></text>
+<text class="rise" style="animation-delay:0.69s" x="64" y="226" font-size="22"><tspan fill="#8B949E">origem</tspan><tspan fill="#1F6F43"> = </tspan><tspan fill="#F5B301">"secretariado executivo → organização"</tspan></text>
+<text class="rise" style="animation-delay:0.91s" x="64" y="266" font-size="22"><tspan fill="#8B949E">paixão</tspan><tspan fill="#1F6F43"> = </tspan><tspan fill="#00C853">"criar apps Android"</tspan></text>
+<text class="rise" style="animation-delay:1.13s" x="64" y="306" font-size="22"><tspan fill="#8B949E">interesses</tspan><tspan fill="#1F6F43"> = </tspan><tspan fill="#F4F1E8">"eletrônica · informática · agentes de IA"</tspan></text>
+<text class="rise" style="animation-delay:1.35s" x="64" y="346" font-size="22"><tspan fill="#8B949E">construindo</tspan><tspan fill="#1F6F43"> = </tspan><tspan fill="#F5B301">"PaperWorld · AniStream · Walter Finance"</tspan></text>
+<text class="rise" style="animation-delay:1.57s" x="64" y="386" font-size="22"><tspan fill="#8B949E">regra</tspan><tspan fill="#1F6F43"> = </tspan><tspan fill="#F4F1E8">"modularizar sempre"</tspan></text>
+<text class="rise" style="animation-delay:1.79s" x="64" y="426" font-size="22"><tspan fill="#8B949E">mindset</tspan><tspan fill="#1F6F43"> = </tspan><tspan fill="#00C853">"território conquistado, linha a linha"</tspan></text>
+
+  <text class="rise" style="animation-delay:2.2s" x="64" y="508" font-size="20" fill="#00C853">&gt; status: no ar <tspan class="blink">█</tspan></text>
+</svg>

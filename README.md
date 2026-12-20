@@ -18,22 +18,9 @@
 
 <div align="center"><img src="./assets/divider.svg" alt="" width="100%" /></div>
 
-## `01 // IDENTIDADE`
+<div align="center"><img src="./assets/cabecalho-01.svg" alt="01 // IDENTIDADE" width="100%" /></div>
 
-```python
-class WalterHenrique:
-    nome       = "Walter Henrique <whsv>"
-    base       = "CIn/UFPE — Recife/PE"
-    origem     = "secretariado executivo → organização como competência"
-    stack      = ["Python", "Pygame", "JavaScript", "WebRTC", "Kotlin"]
-    construindo = "PaperWorld (Paper.io) — jogo de conquista de território"
-    interesses = ["apps Android", "eletrônica digital e hardware",
-                  "informática em geral", "agentes de IA e automação",
-                  "multiplayer e redes", "segurança da informação",
-                  "mapas e dados públicos", "jogos"]
-    regra      = "modularizar: algo simples mal implementado vira um grande problema"
-    mindset    = "território conquistado, linha a linha"
-```
+<div align="center"><img src="./assets/identidade.svg" alt="Cartão de identidade animado de Walter Henrique" width="100%" /></div>
 
 Desenvolvedor em formação no **Centro de Informática da UFPE**. Gosto de
 **informática em geral** — do hardware ao agente de IA — e de criar
@@ -45,64 +32,17 @@ todo dia.
 
 ---
 
-## `02 // TECNOLOGIAS`
+<div align="center"><img src="./assets/cabecalho-02.svg" alt="02 // TECNOLOGIAS" width="100%" /></div>
 
-**Jogos e lógica**
+<div align="center"><img src="./assets/tecnologias.svg" alt="Grade animada de tecnologias" width="100%" /></div>
 
-<p align="center">
-<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00C853" alt="Python" height="44" />
-<img src="https://img.shields.io/badge/Pygame-0D1117?style=for-the-badge&logo=pygame&logoColor=F5B301" alt="Pygame" height="44" />
-<img src="https://img.shields.io/badge/pytest-0D1117?style=for-the-badge&logo=pytest&logoColor=F4F1E8" alt="pytest" height="44" />
-</p>
-
-**Web e tempo real**
-
-<p align="center">
-<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F5B301" alt="JavaScript" height="44" />
-<img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=F4F1E8" alt="HTML5" height="44" />
-<img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=00C853" alt="CSS3" height="44" />
-<img src="https://img.shields.io/badge/WebRTC-0D1117?style=for-the-badge&logo=webrtc&logoColor=00C853" alt="WebRTC" height="44" />
-<img src="https://img.shields.io/badge/TCP%2FSockets-0D1117?style=for-the-badge&logoColor=F4F1E8" alt="TCP / Sockets" height="44" />
-<img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=00C853" alt="TypeScript" height="44" />
-<img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=F4F1E8" alt="React" height="44" />
-<img src="https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=F4F1E8" alt="Next.js" height="44" />
-<img src="https://img.shields.io/badge/Tailwind%20CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=00C853" alt="Tailwind CSS" height="44" />
-<img src="https://img.shields.io/badge/Leaflet-0D1117?style=for-the-badge&logo=leaflet&logoColor=00C853" alt="Leaflet" height="44" />
-</p>
-
-**Mobile**
-
-<p align="center">
-<img src="https://img.shields.io/badge/Kotlin-0D1117?style=for-the-badge&logo=kotlin&logoColor=F5B301" alt="Kotlin" height="44" />
-<img src="https://img.shields.io/badge/Android-0D1117?style=for-the-badge&logo=android&logoColor=00C853" alt="Android" height="44" />
-<img src="https://img.shields.io/badge/Jetpack%20Compose-0D1117?style=for-the-badge&logo=jetpackcompose&logoColor=F4F1E8" alt="Jetpack Compose" height="44" />
-</p>
-
-**Hardware e eletrônica digital**
-
-<p align="center">
-<img src="https://img.shields.io/badge/SystemVerilog-0D1117?style=for-the-badge&logoColor=F5B301" alt="SystemVerilog" height="44" />
-<img src="https://img.shields.io/badge/FPGA-0D1117?style=for-the-badge&logoColor=00C853" alt="FPGA" height="44" />
-<img src="https://img.shields.io/badge/Arquitetura%20de%20Computadores-0D1117?style=for-the-badge&logoColor=F4F1E8" alt="Arquitetura de computadores" height="44" />
-</p>
-
-**Ferramentas e deploy**
-
-<p align="center">
-<img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F5B301" alt="Git" height="44" />
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=F4F1E8" alt="GitHub" height="44" />
-<img src="https://img.shields.io/badge/Vercel-0D1117?style=for-the-badge&logo=vercel&logoColor=F4F1E8" alt="Vercel" height="44" />
-</p>
-
----
-
-## `03 // TERMINAL`
+cabecalho-03.svg" alt="03 // TERMINAL" width="100%" /></div>
 
 <div align="center"><img src="./assets/terminal.svg" alt="Terminal whsv.territorio: módulos carregados e status no ar" width="100%" /></div>
 
 ---
 
-## `04 // PROJETO_EM_DESTAQUE`
+<div align="center"><img src="./assets/cabecalho-04.svg" alt="04 // PROJETO_EM_DESTAQUE" width="100%" /></div>
 
 ### ▦ PaperWorld — Paper.io
 
@@ -126,7 +66,7 @@ sincronização de estado e pelos bots.
 
 ---
 
-## `05 // ARQUIVO_DE_PROJETOS`
+<div align="center"><img src="./assets/cabecalho-05.svg" alt="05 // ARQUIVO_DE_PROJETOS" width="100%" /></div>
 
 <div align="center">
 <a href="https://github.com/Walter-Henri/Paper.io"><img src="./assets/card-paperworld.svg" alt="PaperWorld — conquista de território" width="49%" /></a>
@@ -183,7 +123,7 @@ cronologia e continuidade documentados.
 
 <div align="center"><img src="./assets/divider.svg" alt="" width="100%" /></div>
 
-## `06 // COMPETÊNCIAS`
+<div align="center"><img src="./assets/cabecalho-06.svg" alt="06 // COMPETÊNCIAS" width="100%" /></div>
 
 O que os projetos provam, além da stack:
 
@@ -223,7 +163,7 @@ O que os projetos provam, além da stack:
 
 ---
 
-## `07 // MÉTRICAS_DO_SISTEMA`
+<div align="center"><img src="./assets/cabecalho-07.svg" alt="07 // MÉTRICAS_DO_SISTEMA" width="100%" /></div>
 
 <div align="center"><img src="./assets/metricas.svg" alt="Painel animado de métricas: contribuições, commits, repositórios, sequência e linguagens" width="100%" /></div>
 
@@ -243,7 +183,7 @@ O que os projetos provam, além da stack:
 
 ---
 
-## `08 // MATRIZ_DE_CONTRIBUIÇÕES`
+<div align="center"><img src="./assets/cabecalho-08.svg" alt="08 // MATRIZ_DE_CONTRIBUIÇÕES" width="100%" /></div>
 
 <div align="center">
 
@@ -255,13 +195,13 @@ O que os projetos provam, além da stack:
 
 <div align="center"><img src="./assets/divider.svg" alt="" width="100%" /></div>
 
-## `09 // CONTATO`
+<div align="center"><img src="./assets/cabecalho-09.svg" alt="09 // CONTATO" width="100%" /></div>
 
 <div align="center">
 
-<a href="https://github.com/Walter-Henri"><img src="https://img.shields.io/badge/GitHub-Walter--Henri-0D1117?style=for-the-badge&logo=github&logoColor=00C853" alt="GitHub: Walter-Henri" /></a>
-<a href="https://slide-controle.vercel.app"><img src="https://img.shields.io/badge/SlideSync-AO%20VIVO-0D1117?style=for-the-badge&logo=vercel&logoColor=F5B301" alt="SlideSync ao vivo" /></a>
-<a href="https://arvore-paper.vercel.app/"><img src="https://img.shields.io/badge/PaperWorld-ARQUITETURA-0D1117?style=for-the-badge&logoColor=F4F1E8" alt="Arquitetura do PaperWorld" /></a>
+<a href="https://github.com/Walter-Henri"><img src="./assets/contato.svg" alt="Contato de Walter Henrique" width="100%" /></a>
+
+[GitHub](https://github.com/Walter-Henri) · [SlideSync ao vivo](https://slide-controle.vercel.app) · [Arquitetura do PaperWorld](https://arvore-paper.vercel.app/)
 
 <!-- Troque pelos seus links reais e descomente:
 <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00C853" alt="LinkedIn" /></a>
@@ -271,6 +211,6 @@ O que os projetos provam, além da stack:
 <br />
 <br />
 
-<sub><code>whsv.territorio</code> · Recife/PE · território conquistado, linha a linha █</sub>
+<img src="./assets/rodape.svg" alt="whsv.territorio — Recife/PE" width="100%" />
 
 </div>
