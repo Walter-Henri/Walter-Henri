@@ -1,6 +1,6 @@
 {
-  "contribuicoes": 236,
-  "commits": 202,
+  "contribuicoes": 247,
+  "commits": 213,
   "repositorios": 11,
   "maior_sequencia": 11,
   "seguidores": 4,
@@ -8,27 +8,27 @@
   "linguagens": [
     [
       "Python",
-      61.05
+      62.93
     ],
     [
       "JavaScript",
-      14.88
+      14.15
     ],
     [
       "HTML",
-      10.39
+      9.92
     ],
     [
       "CSS",
-      7.06
+      6.71
     ],
     [
       "Shell",
-      2.86
+      2.71
     ],
     [
       "SystemVerilog",
-      2.14
+      2.03
     ]
   ]
 }
