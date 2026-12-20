@@ -17,7 +17,7 @@
     <rect width="1200" height="560" fill="#0D1117"/>
     <rect class="scan" x="0" y="0" width="80" height="560" fill="#00C853" opacity="0"/>
     <text x="48" y="58" font-size="24" font-weight="700" fill="#F4F1E8">&gt; painel_do_territorio</text>
-    <text x="48" y="84" font-size="15" fill="#8B949E">foto de 20/12/2026 · números públicos do GitHub</text>
+    <text x="48" y="84" font-size="15" fill="#8B949E">atualizado em 20/12/2026 · números públicos do GitHub</text>
     <rect class="eq" style="animation-delay:0.0s" x="820" y="54" width="7" height="10" rx="3" fill="#F5B301"/><rect class="eq" style="animation-delay:0.12s" x="832" y="43" width="7" height="21" rx="3" fill="#00C853"/><rect class="eq" style="animation-delay:0.24s" x="844" y="32" width="7" height="32" rx="3" fill="#00C853"/><rect class="eq" style="animation-delay:0.36s" x="856" y="47" width="7" height="17" rx="3" fill="#00C853"/><rect class="eq" style="animation-delay:0.48s" x="868" y="36" width="7" height="28" rx="3" fill="#00C853"/><rect class="eq" style="animation-delay:0.6s" x="880" y="51" width="7" height="13" rx="3" fill="#F5B301"/><rect class="eq" style="animation-delay:0.72s" x="892" y="40" width="7" height="24" rx="3" fill="#00C853"/><rect class="eq" style="animation-delay:0.84s" x="904" y="29" width="7" height="35" rx="3" fill="#00C853"/><rect class="eq" style="animation-delay:0.96s" x="916" y="44" width="7" height="20" rx="3" fill="#00C853"/><rect class="eq" style="animation-delay:1.08s" x="928" y="33" width="7" height="31" rx="3" fill="#00C853"/><rect class="eq" style="animation-delay:1.2s" x="940" y="48" width="7" height="16" rx="3" fill="#F5B301"/><rect class="eq" style="animation-delay:1.3199999999999998s" x="952" y="37" width="7" height="27" rx="3" fill="#00C853"/><rect class="eq" style="animation-delay:1.44s" x="964" y="52" width="7" height="12" rx="3" fill="#00C853"/><rect class="eq" style="animation-delay:1.56s" x="976" y="41" width="7" height="23" rx="3" fill="#00C853"/><rect class="eq" style="animation-delay:1.68s" x="988" y="30" width="7" height="34" rx="3" fill="#00C853"/><rect class="eq" style="animation-delay:1.7999999999999998s" x="1000" y="45" width="7" height="19" rx="3" fill="#F5B301"/><rect class="eq" style="animation-delay:1.92s" x="1012" y="34" width="7" height="30" rx="3" fill="#00C853"/><rect class="eq" style="animation-delay:2.04s" x="1024" y="49" width="7" height="15" rx="3" fill="#00C853"/><rect class="eq" style="animation-delay:2.16s" x="1036" y="38" width="7" height="26" rx="3" fill="#00C853"/><rect class="eq" style="animation-delay:2.28s" x="1048" y="53" width="7" height="11" rx="3" fill="#00C853"/><rect class="eq" style="animation-delay:2.4s" x="1060" y="42" width="7" height="22" rx="3" fill="#F5B301"/><rect class="eq" style="animation-delay:2.52s" x="1072" y="31" width="7" height="33" rx="3" fill="#00C853"/><rect class="eq" style="animation-delay:2.6399999999999997s" x="1084" y="46" width="7" height="18" rx="3" fill="#00C853"/><rect class="eq" style="animation-delay:2.76s" x="1096" y="35" width="7" height="29" rx="3" fill="#00C853"/><rect class="eq" style="animation-delay:2.88s" x="1108" y="50" width="7" height="14" rx="3" fill="#00C853"/><rect class="eq" style="animation-delay:3.0s" x="1120" y="39" width="7" height="25" rx="3" fill="#F5B301"/><rect class="eq" style="animation-delay:3.12s" x="1132" y="54" width="7" height="10" rx="3" fill="#00C853"/><rect class="eq" style="animation-delay:3.2399999999999998s" x="1144" y="43" width="7" height="21" rx="3" fill="#00C853"/>
     
   <g>
@@ -25,7 +25,7 @@
     <circle cx="74" cy="126" r="6" fill="#00C853" class="pulse" style="animation-delay:0.0s"/>
     <text x="92" y="133" font-size="15" fill="#8B949E">CONTRIBUIÇÕES</text>
     <text x="72" y="188" font-size="44" font-weight="700" fill="#F4F1E8">236</text>
-    <text x="72" y="214" font-size="15" fill="#8B949E">desde 01/01/2025</text>
+    <text x="72" y="214" font-size="15" fill="#8B949E">últimos 12 meses</text>
     <rect x="72" y="226" width="206" height="8" rx="4" fill="#1C2B22"/>
     <rect class="bar" style="animation-delay:0.3s" x="72" y="226" width="189" height="8" rx="4" fill="#00C853"/>
   </g>
@@ -33,7 +33,7 @@
     <rect x="330" y="96" width="254" height="150" rx="12" fill="#111A14" stroke="#1F6F43" stroke-width="1.5"/>
     <circle cx="356" cy="126" r="6" fill="#00C853" class="pulse" style="animation-delay:0.4s"/>
     <text x="374" y="133" font-size="15" fill="#8B949E">COMMITS</text>
-    <text x="354" y="188" font-size="44" font-weight="700" fill="#F4F1E8">201</text>
+    <text x="354" y="188" font-size="44" font-weight="700" fill="#F4F1E8">202</text>
     <text x="354" y="214" font-size="15" fill="#8B949E">histórico público</text>
     <rect x="354" y="226" width="206" height="8" rx="4" fill="#1C2B22"/>
     <rect class="bar" style="animation-delay:0.55s" x="354" y="226" width="164" height="8" rx="4" fill="#00C853"/>
@@ -52,7 +52,7 @@
     <circle cx="920" cy="126" r="6" fill="#F5B301" class="pulse" style="animation-delay:1.2000000000000002s"/>
     <text x="938" y="133" font-size="15" fill="#8B949E">MAIOR SEQUÊNCIA</text>
     <text x="918" y="188" font-size="44" font-weight="700" fill="#F4F1E8">11 dias</text>
-    <text x="918" y="214" font-size="15" fill="#8B949E">25/nov — 05/dez</text>
+    <text x="918" y="214" font-size="15" fill="#8B949E">dias seguidos contribuindo</text>
     <rect x="918" y="226" width="206" height="8" rx="4" fill="#1C2B22"/>
     <rect class="bar" style="animation-delay:1.05s" x="918" y="226" width="127" height="8" rx="4" fill="#F5B301"/>
   </g>
@@ -60,34 +60,34 @@
     
   <text x="48" y="324" font-size="17" fill="#F4F1E8">Python</text>
   <rect x="230" y="306" width="760" height="16" rx="8" fill="#1C2B22"/>
-  <rect class="bar" style="animation-delay:0.6s" x="230" y="306" width="471" height="16" rx="8" fill="#00C853"/>
-  <circle cx="709" cy="314" r="5" fill="#00C853" class="pulse" style="animation-delay:0.0s"/>
-  <text x="1010" y="324" font-size="17" fill="#00C853">62.06%</text>
+  <rect class="bar" style="animation-delay:0.6s" x="230" y="306" width="463" height="16" rx="8" fill="#00C853"/>
+  <circle cx="701" cy="314" r="5" fill="#00C853" class="pulse" style="animation-delay:0.0s"/>
+  <text x="1010" y="324" font-size="17" fill="#00C853">61.05%</text>
   <text x="48" y="360" font-size="17" fill="#F4F1E8">JavaScript</text>
   <rect x="230" y="342" width="760" height="16" rx="8" fill="#1C2B22"/>
-  <rect class="bar" style="animation-delay:0.8s" x="230" y="342" width="114" height="16" rx="8" fill="#F5B301"/>
-  <circle cx="352" cy="350" r="5" fill="#F5B301" class="pulse" style="animation-delay:0.3s"/>
-  <text x="1010" y="360" font-size="17" fill="#F5B301">15.13%</text>
+  <rect class="bar" style="animation-delay:0.8s" x="230" y="342" width="113" height="16" rx="8" fill="#F5B301"/>
+  <circle cx="351" cy="350" r="5" fill="#F5B301" class="pulse" style="animation-delay:0.3s"/>
+  <text x="1010" y="360" font-size="17" fill="#F5B301">14.88%</text>
   <text x="48" y="396" font-size="17" fill="#F4F1E8">HTML</text>
   <rect x="230" y="378" width="760" height="16" rx="8" fill="#1C2B22"/>
-  <rect class="bar" style="animation-delay:1.0s" x="230" y="378" width="80" height="16" rx="8" fill="#F4F1E8"/>
-  <circle cx="318" cy="386" r="5" fill="#F4F1E8" class="pulse" style="animation-delay:0.6s"/>
-  <text x="1010" y="396" font-size="17" fill="#F4F1E8">10.56%</text>
+  <rect class="bar" style="animation-delay:1.0s" x="230" y="378" width="78" height="16" rx="8" fill="#F4F1E8"/>
+  <circle cx="316" cy="386" r="5" fill="#F4F1E8" class="pulse" style="animation-delay:0.6s"/>
+  <text x="1010" y="396" font-size="17" fill="#F4F1E8">10.39%</text>
   <text x="48" y="432" font-size="17" fill="#F4F1E8">CSS</text>
   <rect x="230" y="414" width="760" height="16" rx="8" fill="#1C2B22"/>
-  <rect class="bar" style="animation-delay:1.2000000000000002s" x="230" y="414" width="54" height="16" rx="8" fill="#26A641"/>
-  <circle cx="292" cy="422" r="5" fill="#26A641" class="pulse" style="animation-delay:0.8999999999999999s"/>
-  <text x="1010" y="432" font-size="17" fill="#26A641">7.18%</text>
+  <rect class="bar" style="animation-delay:1.2000000000000002s" x="230" y="414" width="53" height="16" rx="8" fill="#26A641"/>
+  <circle cx="291" cy="422" r="5" fill="#26A641" class="pulse" style="animation-delay:0.8999999999999999s"/>
+  <text x="1010" y="432" font-size="17" fill="#26A641">7.06%</text>
   <text x="48" y="468" font-size="17" fill="#F4F1E8">Shell</text>
   <rect x="230" y="450" width="760" height="16" rx="8" fill="#1C2B22"/>
-  <rect class="bar" style="animation-delay:1.4s" x="230" y="450" width="22" height="16" rx="8" fill="#8B949E"/>
-  <circle cx="260" cy="458" r="5" fill="#8B949E" class="pulse" style="animation-delay:1.2s"/>
-  <text x="1010" y="468" font-size="17" fill="#8B949E">2.90%</text>
+  <rect class="bar" style="animation-delay:1.4s" x="230" y="450" width="21" height="16" rx="8" fill="#8B949E"/>
+  <circle cx="259" cy="458" r="5" fill="#8B949E" class="pulse" style="animation-delay:1.2s"/>
+  <text x="1010" y="468" font-size="17" fill="#8B949E">2.86%</text>
   <text x="48" y="504" font-size="17" fill="#F4F1E8">SystemVerilog</text>
   <rect x="230" y="486" width="760" height="16" rx="8" fill="#1C2B22"/>
   <rect class="bar" style="animation-delay:1.6s" x="230" y="486" width="16" height="16" rx="8" fill="#006D32"/>
   <circle cx="254" cy="494" r="5" fill="#006D32" class="pulse" style="animation-delay:1.5s"/>
-  <text x="1010" y="504" font-size="17" fill="#006D32">2.17%</text>
+  <text x="1010" y="504" font-size="17" fill="#006D32">2.14%</text>
     <text x="48" y="540" font-size="15" fill="#00C853">seguidores 4 · seguindo 5 · conta desde 2025 <tspan class="blink">█</tspan></text>
   </g>
   <rect x="8" y="8" width="1184" height="544" rx="14" fill="none" stroke="#1F6F43" stroke-width="2"/>
