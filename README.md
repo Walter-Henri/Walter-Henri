@@ -49,40 +49,50 @@ todo dia.
 
 **Jogos e lógica**
 
-<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00C853" alt="Python" />
-<img src="https://img.shields.io/badge/Pygame-0D1117?style=for-the-badge&logo=pygame&logoColor=F5B301" alt="Pygame" />
-<img src="https://img.shields.io/badge/pytest-0D1117?style=for-the-badge&logo=pytest&logoColor=F4F1E8" alt="pytest" />
+<p align="center">
+<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00C853" alt="Python" height="44" />
+<img src="https://img.shields.io/badge/Pygame-0D1117?style=for-the-badge&logo=pygame&logoColor=F5B301" alt="Pygame" height="44" />
+<img src="https://img.shields.io/badge/pytest-0D1117?style=for-the-badge&logo=pytest&logoColor=F4F1E8" alt="pytest" height="44" />
+</p>
 
 **Web e tempo real**
 
-<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F5B301" alt="JavaScript" />
-<img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=F4F1E8" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=00C853" alt="CSS3" />
-<img src="https://img.shields.io/badge/WebRTC-0D1117?style=for-the-badge&logo=webrtc&logoColor=00C853" alt="WebRTC" />
-<img src="https://img.shields.io/badge/TCP%2FSockets-0D1117?style=for-the-badge&logoColor=F4F1E8" alt="TCP / Sockets" />
-<img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=00C853" alt="TypeScript" />
-<img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=F4F1E8" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=F4F1E8" alt="Next.js" />
-<img src="https://img.shields.io/badge/Tailwind%20CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=00C853" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Leaflet-0D1117?style=for-the-badge&logo=leaflet&logoColor=00C853" alt="Leaflet" />
+<p align="center">
+<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F5B301" alt="JavaScript" height="44" />
+<img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=F4F1E8" alt="HTML5" height="44" />
+<img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=00C853" alt="CSS3" height="44" />
+<img src="https://img.shields.io/badge/WebRTC-0D1117?style=for-the-badge&logo=webrtc&logoColor=00C853" alt="WebRTC" height="44" />
+<img src="https://img.shields.io/badge/TCP%2FSockets-0D1117?style=for-the-badge&logoColor=F4F1E8" alt="TCP / Sockets" height="44" />
+<img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=00C853" alt="TypeScript" height="44" />
+<img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=F4F1E8" alt="React" height="44" />
+<img src="https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=F4F1E8" alt="Next.js" height="44" />
+<img src="https://img.shields.io/badge/Tailwind%20CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=00C853" alt="Tailwind CSS" height="44" />
+<img src="https://img.shields.io/badge/Leaflet-0D1117?style=for-the-badge&logo=leaflet&logoColor=00C853" alt="Leaflet" height="44" />
+</p>
 
 **Mobile**
 
-<img src="https://img.shields.io/badge/Kotlin-0D1117?style=for-the-badge&logo=kotlin&logoColor=F5B301" alt="Kotlin" />
-<img src="https://img.shields.io/badge/Android-0D1117?style=for-the-badge&logo=android&logoColor=00C853" alt="Android" />
-<img src="https://img.shields.io/badge/Jetpack%20Compose-0D1117?style=for-the-badge&logo=jetpackcompose&logoColor=F4F1E8" alt="Jetpack Compose" />
+<p align="center">
+<img src="https://img.shields.io/badge/Kotlin-0D1117?style=for-the-badge&logo=kotlin&logoColor=F5B301" alt="Kotlin" height="44" />
+<img src="https://img.shields.io/badge/Android-0D1117?style=for-the-badge&logo=android&logoColor=00C853" alt="Android" height="44" />
+<img src="https://img.shields.io/badge/Jetpack%20Compose-0D1117?style=for-the-badge&logo=jetpackcompose&logoColor=F4F1E8" alt="Jetpack Compose" height="44" />
+</p>
 
 **Hardware e eletrônica digital**
 
-<img src="https://img.shields.io/badge/SystemVerilog-0D1117?style=for-the-badge&logoColor=F5B301" alt="SystemVerilog" />
-<img src="https://img.shields.io/badge/FPGA-0D1117?style=for-the-badge&logoColor=00C853" alt="FPGA" />
-<img src="https://img.shields.io/badge/Arquitetura%20de%20Computadores-0D1117?style=for-the-badge&logoColor=F4F1E8" alt="Arquitetura de computadores" />
+<p align="center">
+<img src="https://img.shields.io/badge/SystemVerilog-0D1117?style=for-the-badge&logoColor=F5B301" alt="SystemVerilog" height="44" />
+<img src="https://img.shields.io/badge/FPGA-0D1117?style=for-the-badge&logoColor=00C853" alt="FPGA" height="44" />
+<img src="https://img.shields.io/badge/Arquitetura%20de%20Computadores-0D1117?style=for-the-badge&logoColor=F4F1E8" alt="Arquitetura de computadores" height="44" />
+</p>
 
 **Ferramentas e deploy**
 
-<img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F5B301" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=F4F1E8" alt="GitHub" />
-<img src="https://img.shields.io/badge/Vercel-0D1117?style=for-the-badge&logo=vercel&logoColor=F4F1E8" alt="Vercel" />
+<p align="center">
+<img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F5B301" alt="Git" height="44" />
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=F4F1E8" alt="GitHub" height="44" />
+<img src="https://img.shields.io/badge/Vercel-0D1117?style=for-the-badge&logo=vercel&logoColor=F4F1E8" alt="Vercel" height="44" />
+</p>
 
 ---
 
