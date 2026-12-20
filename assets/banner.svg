@@ -118,14 +118,30 @@
               stroke-width="3" stroke-dasharray="7 6" class="pulse"/>
     <rect x="1070" y="284" width="16" height="16" fill="#F5B301" class="pulse"/>
 
-    <!-- texto -->
+    <circle cx="288" cy="52" r="3" fill="#F5B301" class="pulse" style="animation-delay:0.00s"/>
+<circle cx="623" cy="165" r="2" fill="#00C853" class="pulse" style="animation-delay:0.37s"/>
+<circle cx="345" cy="92" r="3" fill="#00C853" class="pulse" style="animation-delay:0.74s"/>
+<circle cx="238" cy="256" r="2" fill="#F5B301" class="pulse" style="animation-delay:1.11s"/>
+<circle cx="121" cy="87" r="2" fill="#00C853" class="pulse" style="animation-delay:1.48s"/>
+<circle cx="536" cy="298" r="3" fill="#00C853" class="pulse" style="animation-delay:1.85s"/>
+<circle cx="114" cy="141" r="3" fill="#F5B301" class="pulse" style="animation-delay:2.22s"/>
+<circle cx="919" cy="152" r="2.5" fill="#00C853" class="pulse" style="animation-delay:2.59s"/>
+<circle cx="629" cy="43" r="2" fill="#00C853" class="pulse" style="animation-delay:2.96s"/>
+<circle cx="925" cy="214" r="2.5" fill="#F5B301" class="pulse" style="animation-delay:3.33s"/>
+<circle cx="378" cy="150" r="2.5" fill="#00C853" class="pulse" style="animation-delay:3.70s"/>
+<circle cx="269" cy="87" r="2.5" fill="#00C853" class="pulse" style="animation-delay:4.07s"/>
+<circle cx="258" cy="223" r="2.5" fill="#F5B301" class="pulse" style="animation-delay:4.44s"/>
+<circle cx="601" cy="62" r="3" fill="#00C853" class="pulse" style="animation-delay:4.81s"/>
+<circle cx="1000" cy="103" r="2.5" fill="#00C853" class="pulse" style="animation-delay:5.18s"/>
+<circle cx="221" cy="190" r="3" fill="#F5B301" class="pulse" style="animation-delay:5.55s"/>
+<!-- texto -->
     <g class="mono">
       <text class="rise" style="animation-delay:.1s" x="64" y="88" font-size="19" fill="#00C853">&gt; whsv@territorio:~$ whoami</text>
       <text class="rise" style="animation-delay:.3s" x="60" y="162" font-size="63" font-weight="700" letter-spacing="1" fill="#F4F1E8">WALTER HENRIQUE</text>
       <rect class="rise" style="animation-delay:.5s" x="64" y="182" width="220" height="4" fill="#F5B301"/>
       <text class="rise" style="animation-delay:.6s" x="64" y="222" font-size="24" fill="#F5B301">desenvolvedor · CIn/UFPE · Recife</text>
       <text class="rise" style="animation-delay:.8s" x="64" y="262" font-size="19" fill="#8B949E">Android · Python · JavaScript · WebRTC · FPGA · IA</text>
-      <text class="rise" style="animation-delay:1s" x="64" y="300" font-size="17" fill="#00C853">território conquistado, linha a linha <tspan class="blink">█</tspan></text>
+      <text class="rise" style="animation-delay:1s" x="64" y="300" font-size="17" fill="#00C853">território conquistado, linha a linha <tspan class="blink">█</tspan><tspan x="64" dy="26" font-size="13" fill="#1F6F43">8.0476° S · 34.8770° O — Recife</tspan></text>
     </g>
   </g>
 
